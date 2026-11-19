@@ -1,0 +1,202 @@
+
+/* GENERAL WEBSITE STYLE */
+
+body
+{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f0e8;
+    color: #252c3a;
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar
+{
+    background-color: #202b42;
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.navbar a
+{
+    color: white;
+    text-decoration: none;
+}
+
+.navbar a:hover
+{
+    color: #e6b86b;
+}
+
+
+/* HOME PAGE */
+
+.home
+{
+    background-color: #202b42;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.home h1
+{
+    font-size: 50px;
+}
+
+.home p
+{
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+
+/* BUTTONS */
+
+button
+{
+    background-color: #e6b86b;
+    color: #202b42;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover
+{
+    background-color: #d5a34f;
+}
+
+
+/* PAGE CONTAINERS */
+
+.container
+{
+    padding: 40px;
+    text-align: center;
+}
+
+.container h1
+{
+    font-size: 35px;
+}
+
+
+/* CARDS */
+
+.card-container
+{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.card
+{
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 3px 8px lightgray;
+}
+
+.card img
+{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card h3
+{
+    color: #202b42;
+}
+
+.card p
+{
+    line-height: 1.5;
+}
+
+.card a
+{
+    color: #a8792c;
+    text-decoration: none;
+}
+
+
+/* MOVIE NIGHT RULES */
+
+.rules
+{
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 500px;
+    margin: auto;
+    text-align: left;
+    line-height: 2;
+}
+
+
+/* MOVIE PICKER */
+
+.picker
+{
+    background-color: #202b42;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.picker h1
+{
+    font-size: 40px;
+}
+
+.movie-result
+{
+    background-color: white;
+    color: #202b42;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 500px;
+    margin: 40px auto;
+}
+
+.movie-result p
+{
+    line-height: 1.5;
+}
+
+
+/* SMALLER SCREENS */
+
+@media (max-width: 700px)
+{
+    .navbar
+    {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .card-container
+    {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .home h1
+    {
+        font-size: 35px;
+    }
+}

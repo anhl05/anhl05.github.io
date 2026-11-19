@@ -155,35 +155,3 @@ button:disabled {
     font-size: 14px;
     line-height: 1.6;
 }
-
-.upgrade-card strong {
-    color: #0f766e;
-}
-
-footer {
-    padding: 20px;
-    color: #b8dedd;
-    font-size: 12px;
-}
-
-@media (max-width: 480px) {
-    body {
-        padding: 16px 10px;
-    }
-
-    h1 {
-        font-size: 32px;
-    }
-
-    #score-display {
-        font-size: 25px;
-    }
-
-    #shop {
-        padding: 22px 14px;
-    }
-
-    .upgrade-card {
-        padding: 18px;
-    }
-}

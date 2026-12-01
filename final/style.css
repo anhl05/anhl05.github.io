@@ -200,3 +200,33 @@ button:hover
         font-size: 35px;
     }
 }
+
+/* MOVIE WATCHLIST */
+
+.watchlist
+{
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 500px;
+    margin: auto;
+    text-align: left;
+    box-shadow: 0px 3px 8px lightgray;
+}
+
+.watchlist p
+{
+    padding: 10px;
+    border-bottom: 1px solid lightgray;
+}
+
+.watchlist input
+{
+    margin-right: 12px;
+    cursor: pointer;
+}
+
+.watchlist input:checked
+{
+    accent-color: #e6b86b;
+}

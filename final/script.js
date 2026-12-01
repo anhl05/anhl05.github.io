@@ -106,3 +106,49 @@ function pickMovie()
     document.getElementById("movie-description").innerText = selectedMovie.description;
 
 }
+
+
+// SAVE WATCHED MOVIES
+
+function saveWatched(movieID)
+{
+    let watchedMovie = document.getElementById(movieID).checked;
+
+    localStorage.setItem("watched-" + movieID, watchedMovie);
+}
+
+
+// LOAD WATCHED MOVIES
+
+function loadMovie(movieID)
+{
+    let savedMovie = localStorage.getItem("watched-" + movieID);
+
+    if(savedMovie === "true")
+    {
+        document.getElementById(movieID).checked = true;
+    }
+}
+
+// LOAD ALL SAVED MOVIES
+
+function loadWatched()
+{
+    loadMovie("mean-girls");
+    loadMovie("legally-blonde");
+    loadMovie("notebook");
+    loadMovie("inside-out");
+    loadMovie("jurassic-park");
+    loadMovie("spider-man");
+    loadMovie("finding-nemo");
+    loadMovie("paddington");
+    loadMovie("devil-wears-prada");
+    loadMovie("interstellar");
+    loadMovie("coco");
+    loadMovie("jumanji");
+}
+
+
+// LOAD SAVED CHECKLIST WHEN WEBSITE OPENS
+
+loadWatched();

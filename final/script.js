@@ -1,6 +1,3 @@
-
-// MOVIE DATABASE
-
 let movies = [
 
     {
@@ -77,60 +74,37 @@ let movies = [
 
 ];
 
-
-// GO TO MOVIE PICKER
-
 function goToPicker()
 {
     document.getElementById("picker").scrollIntoView();
 }
 
-
-// RANDOM MOVIE PICKER
-
 function pickMovie()
 {
-    // Choose a random movie from the list
 
     let randomNumber = Math.floor(Math.random() * movies.length);
-
     let selectedMovie = movies[randomNumber];
 
-
-    // Display the movie information
-
     document.getElementById("movie-title").innerText = selectedMovie.title;
-
     document.getElementById("movie-genre").innerText = selectedMovie.genre;
-
     document.getElementById("movie-description").innerText = selectedMovie.description;
 
 }
 
-
-// SAVE WATCHED MOVIES
-
 function saveWatched(movieID)
 {
     let watchedMovie = document.getElementById(movieID).checked;
-
     localStorage.setItem("watched-" + movieID, watchedMovie);
 }
-
-
-// LOAD WATCHED MOVIES
 
 function loadMovie(movieID)
 {
     let savedMovie = localStorage.getItem("watched-" + movieID);
-
     if(savedMovie === "true")
     {
         document.getElementById(movieID).checked = true;
     }
 }
-
-// LOAD ALL SAVED MOVIES
 
 function loadWatched()
 {
@@ -147,8 +121,5 @@ function loadWatched()
     loadMovie("coco");
     loadMovie("jumanji");
 }
-
-
-// LOAD SAVED CHECKLIST WHEN WEBSITE OPENS
 
 loadWatched();
